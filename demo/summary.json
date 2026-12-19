@@ -1,0 +1,85 @@
+{
+  "total_vehicles": 12,
+  "by_direction": {
+    "forward": 6,
+    "backward": 6
+  },
+  "by_class": {
+    "car": 10,
+    "bus": 2
+  },
+  "by_class_direction": {
+    "car": {
+      "forward": 5,
+      "backward": 5
+    },
+    "bus": {
+      "forward": 1,
+      "backward": 1
+    }
+  },
+  "unique_track_ids": 28,
+  "avg_speed_px_s": 137.28,
+  "timeline_5s": [
+    {
+      "bin": 0,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "forward": 1,
+      "backward": 1,
+      "total": 2
+    },
+    {
+      "bin": 1,
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "forward": 4,
+      "backward": 2,
+      "total": 6
+    },
+    {
+      "bin": 2,
+      "start_s": 10.0,
+      "end_s": 15.0,
+      "forward": 1,
+      "backward": 3,
+      "total": 4
+    }
+  ],
+  "peak_bin": {
+    "bin": 1,
+    "start_s": 5.0,
+    "end_s": 10.0,
+    "forward": 4,
+    "backward": 2,
+    "total": 6
+  },
+  "first_event_s": 3.55,
+  "last_event_s": 13.85,
+  "run": {
+    "source": "C:\\Users\\99601\\WorkBuddy\\2026-12-16-14-04-12\\yolo-vehicle-counter\\demo\\traffic_test.mp4",
+    "model": "weights/yolo11n.pt",
+    "tracker": "bytetrack.yaml",
+    "conf": 0.3,
+    "imgsz": 640,
+    "classes": [
+      "car",
+      "motorcycle",
+      "bus",
+      "truck"
+    ],
+    "line": [
+      320.0,
+      350.0,
+      320.0,
+      10.0
+    ],
+    "frame_width": 640,
+    "frame_height": 360,
+    "source_fps": 20.0,
+    "frames": 320,
+    "elapsed_s": 11.73,
+    "processing_fps": 27.29,
+    "device": "cpu"
+  }
+}

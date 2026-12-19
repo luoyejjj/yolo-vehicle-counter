@@ -1,0 +1,13 @@
+﻿frame,timestamp_s,track_id,class,direction,direction_label,confidence,crossing_x,crossing_y,speed_px_s
+71,3.55,1,car,forward,IN,0.883,320.0,104.8,140.0
+98,4.9,2,car,backward,OUT,0.902,320.0,249.5,127.1
+118,5.9,8,bus,forward,IN,0.762,320.0,105.1,110.5
+119,5.95,10,car,backward,OUT,0.901,320.0,249.6,159.2
+136,6.8,11,car,forward,IN,0.845,320.0,104.4,130.1
+172,8.6,13,car,backward,OUT,0.9,320.0,250.5,133.1
+183,9.15,18,car,forward,IN,0.888,320.0,104.5,145.8
+197,9.85,28,car,forward,IN,0.812,320.0,104.6,170.3
+216,10.8,24,bus,backward,OUT,0.384,320.0,250.4,97.6
+229,11.45,39,car,backward,OUT,0.895,320.0,249.5,142.3
+263,13.15,42,car,forward,IN,0.717,320.0,104.4,130.0
+277,13.85,44,car,backward,OUT,0.906,320.0,250.6,161.4

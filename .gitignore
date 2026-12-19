@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+*.pt
+*.onnx
+*.engine
+# 5.6 MB 官方权重随仓库提供, 保证开箱即用
+!weights/yolo11n.pt
+app/uploads/
+app/static/results/*
+!app/static/results/.gitkeep
+.pytest_cache/

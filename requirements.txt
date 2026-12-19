@@ -1,0 +1,13 @@
+# 基于 Ultralytics YOLO 的车辆自动计数系统
+# Python 3.11+ (本项目在 Python 3.13 / Windows x64 验证)
+ultralytics==8.4.240
+lap>=0.5.12
+flask>=3.0
+# 以下由 ultralytics 自动安装, 显式列出便于复现:
+torch>=2.6
+torchvision>=0.21
+opencv-python>=4.10
+numpy>=1.26
+pillow>=10.0
+matplotlib>=3.8
+pyyaml>=6.0

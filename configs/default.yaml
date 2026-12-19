@@ -1,0 +1,19 @@
+# 车辆自动计数默认配置
+model: weights/yolo11n.pt
+tracker: bytetrack.yaml        # 静态相机首选轻量 ByteTrack; 运动相机可换 botsort.yaml
+conf: 0.30
+iou: 0.50
+imgsz: 640
+device: cpu
+classes: [car, motorcycle, bus, truck]   # COCO 车辆类
+line: null                   # x1,y1,x2,y2; null 表示自动水平线
+line_ratio: 0.62             # 自动线位于画面高度的比例
+forward_label: IN            # 法向正侧 (水平线即向下) 方向标签
+backward_label: OUT          # 反方向标签
+dead_zone: 4.0               # 检测线死区(像素), 抑制抖动
+stable_frames: 2             # 连续 N 帧在异侧才确认越线
+cooldown_frames: 15          # 同 ID 同方向的计数冷却(帧)
+line_margin: 20.0           # 交点允许超出检测线两端的像素
+save_video: true
+max_frames: 0
+progress_every: 10
